@@ -2,6 +2,11 @@
 
 Application web complète de mentorat permettant aux étudiants de se connecter avec des mentors professionnels.
 
+demo complete: https://www.youtube.com/watch?v=0rCDvRlvS6E&t=130s
+
+<img width="2517" height="1577" alt="image" src="https://github.com/user-attachments/assets/faccdc8f-6575-4adb-950f-f4bfb10b65ea" />
+
+
 ## 🎯 Fonctionnalités Principales
 
 - **Authentification sécurisée** (JWT) avec rôles Étudiant/Mentor
